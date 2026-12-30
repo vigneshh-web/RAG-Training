@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+embedding_cache.json
+query_cache.json
+answer_cache.json
+task2_checkpoint.json

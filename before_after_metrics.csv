@@ -1,0 +1,3 @@
+Stage,faithfulness,answer_relevancy,context_precision,context_recall
+Before,0.95,0.74,0.25,1.0
+After,1.0,0.882,,1.0
